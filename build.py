@@ -1,4 +1,4 @@
-# Embeds subset copies of Space Grotesk and JetBrains Mono (both SIL Open Font License) into each SVG,
+# Embeds subset copies of Schibsted Grotesk and JetBrains Mono (both SIL Open Font License) into each SVG,
 # so GitHub shows the real type. Reads src/*.svg, writes img/*.svg. Needs: pip install fonttools brotli
 # The fonts are fetched once from the google/fonts repository into fonts/ and then reused.
 import base64, glob, io, os, re, urllib.request
@@ -6,7 +6,7 @@ from fontTools import subset
 from fontTools.ttLib import TTFont
 
 FONTS = {
-    'SG': ('SpaceGrotesk.ttf', 'https://github.com/google/fonts/raw/main/ofl/spacegrotesk/SpaceGrotesk%5Bwght%5D.ttf'),
+    'SG': ('SchibstedGrotesk.ttf', 'https://github.com/google/fonts/raw/main/ofl/schibstedgrotesk/SchibstedGrotesk%5Bwght%5D.ttf'),
     'JB': ('JetBrainsMono.ttf', 'https://github.com/google/fonts/raw/main/ofl/jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf'),
 }
 os.makedirs('fonts', exist_ok=True)
@@ -28,7 +28,7 @@ def face(name, text):
     f.flavor = 'woff2'
     f.save(b)
     data = base64.b64encode(b.getvalue()).decode()
-    return "@font-face{font-family:'%s';src:url(data:font/woff2;base64,%s) format('woff2');font-weight:300 700}" % (name, data)
+    return "@font-face{font-family:'%s';src:url(data:font/woff2;base64,%s) format('woff2');font-weight:400 900}" % (name, data)
 
 for src in sorted(glob.glob('src/*.svg')):
     svg = open(src, encoding='utf-8').read()

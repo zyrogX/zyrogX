@@ -9,16 +9,16 @@
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs>
-<linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34f5c5"/><stop offset="1" stop-color="#a371f7"/></linearGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#151b23" stroke-width="1"/></pattern>
-<radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#a371f7" stop-opacity=".07"/><stop offset="1" stop-color="#a371f7" stop-opacity="0"/></radialGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff500"/><stop offset="1" stop-color="#f1f1ec"/></linearGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#1e1e25"/></pattern>
+<radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#f1f1ec" stop-opacity="0"/><stop offset="1" stop-color="#f1f1ec" stop-opacity="0"/></radialGradient>
 </defs>
-<rect width="590" height="200" rx="12" fill="#0d1117"/><rect width="590" height="200" rx="12" fill="url(#grid)"/><rect x=".5" y=".5" width="589" height="199" rx="11.5" fill="none" stroke="#30363d"/>
+<rect width="590" height="200" rx="22" fill="#0e0e11"/><rect width="590" height="200" rx="22" fill="url(#grid)"/><rect x=".5" y=".5" width="589" height="199" rx="21.5" fill="none" stroke="#26262d"/>
 <circle cx="40" cy="42" r="6" fill="#f37626"/>
-<text x="54" y="47" class="m" font-size="13" fill="#9198a1">Jupyter · email-spam-ham-phishing-detector</text>
-<text x="552" y="48" class="m" font-size="18" fill="#34f5c5" text-anchor="end">↗</text>
-<text x="32" y="88" class="s" font-size="26" font-weight="700" letter-spacing="-.6" fill="#f0f6fc">Spam &amp; Phishing Detector</text>
-<text x="32" y="114" class="s" font-size="16" fill="#9198a1">Sorts emails into ham, spam or phishing.</text>
-<text x="32" y="135" class="s" font-size="16" fill="#9198a1">XGBoost with SMOTE for the rare classes.</text>
-<rect x="32" y="146" width="83" height="28" rx="14" fill="#161b22" stroke="#30363d"/><text x="46" y="165" class="m" font-size="13" font-weight="400" fill="#f0f6fc">XGBoost</text><rect x="123" y="146" width="51" height="28" rx="14" fill="#161b22" stroke="#30363d"/><text x="137" y="165" class="m" font-size="13" font-weight="400" fill="#f0f6fc">NLP</text>
+<text x="54" y="47" class="m" font-size="13" fill="#b9b9c0">Jupyter · email-spam-ham-phishing-detector</text>
+<text x="552" y="48" class="m" font-size="18" fill="#fff500" text-anchor="end">↗</text>
+<text x="32" y="88" class="s" font-size="26" font-weight="800" letter-spacing="-0.72" fill="#f1f1ec">Spam &amp; Phishing Detector</text>
+<text x="32" y="114" class="s" font-size="16" fill="#b9b9c0">Sorts emails into ham, spam or phishing.</text>
+<text x="32" y="135" class="s" font-size="16" fill="#b9b9c0">XGBoost with SMOTE for the rare classes.</text>
+<rect x="32" y="146" width="83" height="28" rx="14" fill="#15151a" stroke="#26262d"/><text x="46" y="165" class="m" font-size="13" font-weight="400" fill="#f1f1ec">XGBoost</text><rect x="123" y="146" width="51" height="28" rx="14" fill="#15151a" stroke="#26262d"/><text x="137" y="165" class="m" font-size="13" font-weight="400" fill="#f1f1ec">NLP</text>
 </svg>

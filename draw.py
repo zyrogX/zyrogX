@@ -39,9 +39,9 @@ TRAINING = [  # (goal, percent done) for the "training log" card; update as you 
 ]
 # --------------------------------------------------------------
 
-BG, PANEL, LINE = '#0d1117', '#161b22', '#30363d'  # GitHub dark theme
-TEXT, MUTED, DIM = '#f0f6fc', '#9198a1', '#6e7681'
-MINT, VIOLET = '#34f5c5', '#a371f7'
+BG, PANEL, LINE = '#0e0e11', '#15151a', '#26262d'  # near-black, one yellow accent
+TEXT, MUTED, DIM = '#f1f1ec', '#b9b9c0', '#7f7f88'
+MINT, VIOLET = '#fff500', '#f1f1ec'  # accent (yellow), second colour
 LANG = {'Python': '#3776ab', 'Jupyter': '#f37626', 'Dart': '#00b4ab', 'App': VIOLET}
 
 HEAD = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{a}">
@@ -56,8 +56,8 @@ HEAD = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{
 </style>
 <defs>
 <linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{mint}"/><stop offset="1" stop-color="{violet}"/></linearGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#151b23" stroke-width="1"/></pattern>
-<radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="{violet}" stop-opacity=".07"/><stop offset="1" stop-color="{violet}" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#1e1e25"/></pattern>
+<radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="{violet}" stop-opacity="0"/><stop offset="1" stop-color="{violet}" stop-opacity="0"/></radialGradient>
 </defs>
 '''
 
@@ -65,9 +65,9 @@ def head(w, h, a, css=''):
     return HEAD.format(w=w, h=h, a=esc(a), css=css, mint=MINT, violet=VIOLET)
 
 def card(w, h, glow=True):
-    return (f'<rect width="{w}" height="{h}" rx="12" fill="{BG}"/><rect width="{w}" height="{h}" rx="12" fill="url(#grid)"/>'
-            + (f'<rect width="{w}" height="{h}" rx="12" fill="url(#glow)"/>' if glow else '')
-            + f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="11.5" fill="none" stroke="{LINE}"/>')
+    return (f'<rect width="{w}" height="{h}" rx="22" fill="{BG}"/><rect width="{w}" height="{h}" rx="22" fill="url(#grid)"/>'
+            + (f'<rect width="{w}" height="{h}" rx="22" fill="url(#glow)"/>' if glow else '')
+            + f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="21.5" fill="none" stroke="{LINE}"/>')
 
 def esc(t):
     return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;')
@@ -113,7 +113,7 @@ for i, (t, hot) in enumerate(CHIPS):
     x += cw + 10
 w('hero', head(1200, 300, f"Hi, I'm {NAME_FIRST} {NAME_LAST}. {TAGLINE}", hero_css) + card(1200, 300) + f'''
 <text x="56" y="70" class="m up" font-size="15" fill="{MINT}">// hello, world</text>
-<text x="56" y="136" class="s up" font-size="62" font-weight="700" letter-spacing="-2" fill="{TEXT}" style="animation-delay:.1s">{NAME_FIRST} <tspan fill="url(#gr)">{NAME_LAST}</tspan></text>
+<text x="56" y="136" class="s up" font-size="62" font-weight="800" letter-spacing="-2.4" fill="{TEXT}" style="animation-delay:.1s">{NAME_FIRST} <tspan fill="{MINT}">{NAME_LAST}</tspan></text>
 <text x="58" y="186" class="s up" font-size="22" fill="{MUTED}" style="animation-delay:.2s">{esc(TAGLINE)}</text>
 {''.join(cs)}
 {neural_net()}
@@ -122,7 +122,7 @@ w('hero', head(1200, 300, f"Hi, I'm {NAME_FIRST} {NAME_LAST}. {TAGLINE}", hero_c
 # ---------- buttons ----------
 for name, label, sub, hot in BUTTONS:
     bw = int(mono_w(label, 17) + (mono_w(sub, 14) + 14 if sub else 0) + 46)
-    fg, bg, bd, sc = (BG, MINT, MINT, '#0d5c4b') if hot else (TEXT, PANEL, LINE, MUTED)
+    fg, bg, bd, sc = (BG, MINT, MINT, '#3d3b12') if hot else (TEXT, PANEL, LINE, MUTED)
     w(name, head(bw, 46, f'{label} {sub}'.strip()) + f'''<rect x="1" y="1" width="{bw-2}" height="44" rx="12" fill="{bg}" stroke="{bd}"/>
 <text x="23" y="29" class="m" font-size="17" font-weight="700" fill="{fg}">{esc(label)}{f'<tspan font-weight="400" fill="{sc}" font-size="14" dx="14">{esc(sub)}</tspan>' if sub else ''}</text>
 </svg>''')
@@ -140,7 +140,7 @@ for i, (label, items) in enumerate(STACK):
     y += 52
 H = y + 26
 w('stack', head(1200, H, 'Tech stack: ' + '; '.join(f'{l}: {", ".join(i)}' for l, i in STACK)) + card(1200, H, glow=False) + f'''
-<text x="48" y="70" class="s up" font-size="32" font-weight="700" letter-spacing="-1" fill="{TEXT}">What I work with</text>
+<text x="48" y="70" class="s up" font-size="32" font-weight="800" letter-spacing="-1.2" fill="{TEXT}">What I work with</text>
 <line x1="48" y1="90" x2="1152" y2="90" stroke="{LINE}"/>
 {''.join(rows)}
 </svg>''')
@@ -156,7 +156,7 @@ for name, repo, title, lang, desc, tags in PROJECTS:
 <circle cx="40" cy="42" r="6" fill="{LANG.get(lang, MUTED)}"/>
 <text x="54" y="47" class="m" font-size="13" fill="{MUTED}">{esc(lang)} · {esc(repo)}</text>
 <text x="552" y="48" class="m" font-size="18" fill="{MINT}" text-anchor="end">↗</text>
-<text x="32" y="88" class="s" font-size="26" font-weight="700" letter-spacing="-.6" fill="{TEXT}">{esc(title)}</text>
+<text x="32" y="88" class="s" font-size="26" font-weight="800" letter-spacing="-0.72" fill="{TEXT}">{esc(title)}</text>
 <text x="32" y="114" class="s" font-size="16" fill="{MUTED}">{esc(desc[0])}</text>
 <text x="32" y="135" class="s" font-size="16" fill="{MUTED}">{esc(desc[1])}</text>
 {''.join(tg)}
@@ -175,7 +175,7 @@ for i, (goal, pct) in enumerate(TRAINING):
 <text x="60" y="{y}" class="m" font-size="16" fill="{DIM}">Epoch {i+1}/{len(TRAINING)}</text>
 <text x="200" y="{y}" class="m" font-size="16" fill="{TEXT}">{goal}</text>
 <rect x="{bar_x}" y="{y-13}" width="{bar_w}" height="14" rx="7" fill="{PANEL}" stroke="{LINE}"/>
-<rect x="{bar_x}" y="{y-13}" width="{bar_w * pct / 100:.0f}" height="14" rx="7" fill="url(#gr)" class="bar" style="animation-delay:{d + .2:.2f}s"/>
+<rect x="{bar_x}" y="{y-13}" width="{bar_w * pct / 100:.0f}" height="14" rx="7" fill="{MINT}" class="bar" style="animation-delay:{d + .2:.2f}s"/>
 <text x="1010" y="{y}" class="m" font-size="16" font-weight="700" fill="{MINT if pct >= 50 else MUTED}">{pct:>3}%</text>
 </g>''')
     y += 38
@@ -189,8 +189,8 @@ w('training', head(1200, H, 'Training log of my goals: ' + ', '.join(f'{g.replac
   '.ty{animation:ty .55s steps(20) both}@keyframes ty{from{clip-path:inset(0 100% 0 0)}}'
   '.bar{animation:gw 1.1s cubic-bezier(.2,.8,.2,1) both}@keyframes gw{from{width:0}}'
   '.bl{animation:bl 1.1s steps(1) infinite}@keyframes bl{50%{opacity:0}}') + card(1200, H, glow=False) + f'''
-<rect x="24" y="24" width="1152" height="{H - 48}" rx="14" fill="#010409" stroke="{LINE}"/>
-<circle cx="50" cy="52" r="6" fill="#ff5f6d"/><circle cx="70" cy="52" r="6" fill="#30363d"/><circle cx="90" cy="52" r="6" fill="{MINT}"/>
+<rect x="24" y="24" width="1152" height="{H - 48}" rx="14" fill="#121217" stroke="{LINE}"/>
+<circle cx="50" cy="52" r="6" fill="#ff6b6b"/><circle cx="70" cy="52" r="6" fill="#3a3a42"/><circle cx="90" cy="52" r="6" fill="{MINT}"/>
 <text x="600" y="57" class="m" font-size="14" fill="{DIM}" text-anchor="middle">training — goals for 2026</text>
 <line x1="24" y1="76" x2="1176" y2="76" stroke="{LINE}"/>
 {''.join(lines)}
@@ -223,13 +223,13 @@ tiles = [(fmt(cal['totalContributions']), ['contributions in', 'the last year'],
 ts = []
 for i, (big, small, hot) in enumerate(tiles):
     x = 48 + i * 280
-    fg, sub, bg, bd = (BG, '#0d5c4b', MINT, MINT) if hot else (TEXT, MUTED, PANEL, LINE)
+    fg, sub, bg, bd = (BG, '#3d3b12', MINT, MINT) if hot else (TEXT, MUTED, PANEL, LINE)
     ts.append(f'''<g class="up" style="animation-delay:{.15 + i * .1:.2f}s"><rect x="{x}" y="108" width="264" height="164" rx="16" fill="{bg}" stroke="{bd}"/>
-<text x="{x + 22}" y="178" class="s" font-size="58" font-weight="700" letter-spacing="-2" fill="{fg}">{big}</text>
+<text x="{x + 22}" y="178" class="s" font-size="58" font-weight="800" letter-spacing="-2.4" fill="{fg}">{big}</text>
 <text x="{x + 22}" y="216" class="m" font-size="14" fill="{sub}">{small[0]}</text><text x="{x + 22}" y="238" class="m" font-size="14" fill="{sub}">{small[1]}</text></g>''')
 w('stats', head(1200, 312, f'On GitHub: {tiles[0][0]} contributions in the last year, {tiles[1][0]} active days, a {tiles[2][0]}-day longest streak, {tiles[3][0]} on my best day.')
   + card(1200, 312) + f'''
-<text x="48" y="72" class="s up" font-size="32" font-weight="700" letter-spacing="-1" fill="{TEXT}">On GitHub</text>
+<text x="48" y="72" class="s up" font-size="32" font-weight="800" letter-spacing="-1.2" fill="{TEXT}">On GitHub</text>
 <text x="1152" y="70" class="m up" font-size="14" fill="{DIM}" text-anchor="end">{stamp}</text>
 {''.join(ts)}
 </svg>''')
@@ -238,7 +238,7 @@ w('stats', head(1200, 312, f'On GitHub: {tiles[0][0]} contributions in the last 
 last = weeks[-52:]
 vals = sorted(n for wk in last for _, n in wk if n)
 cut = [vals[int(len(vals) * f)] for f in (.25, .5, .75)] if vals else [1, 2, 3]
-SHADES = [PANEL, '#0f3a33', '#12705e', '#20b392', MINT]
+SHADES = [PANEL, '#3a3812', '#7a7614', '#c4bd0c', MINT]
 def shade(n):
     if not n: return SHADES[0]
     return SHADES[1 + sum(n > c for c in cut)]
@@ -259,7 +259,7 @@ legend = ''.join(f'<rect x="{1040 + i * 22}" y="{legend_y - 13}" width="16" heig
 H = legend_y + 30
 w('heatmap', head(1200, H, f'Contributions per day over the last year: {fmt(cal["totalContributions"])} in total.',
   '.c{animation:fd .5s ease both}@keyframes fd{from{opacity:0}}') + card(1200, H, glow=False) + f'''
-<text x="48" y="64" class="s up" font-size="26" font-weight="700" letter-spacing="-.8" fill="{TEXT}">A year of commits</text>
+<text x="48" y="64" class="s up" font-size="26" font-weight="800" letter-spacing="-0.96" fill="{TEXT}">A year of commits</text>
 <text x="1152" y="62" class="m up" font-size="14" fill="{DIM}" text-anchor="end">{fmt(cal["totalContributions"])} contributions</text>
 {''.join(labels)}{''.join(cells)}
 <text x="1030" y="{legend_y}" class="m" font-size="12" fill="{DIM}" text-anchor="end">less</text>{legend}<text x="1156" y="{legend_y}" class="m" font-size="12" fill="{DIM}">more</text>
