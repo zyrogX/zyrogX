@@ -9,38 +9,38 @@
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs>
-<linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34f5c5"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#141c2e" stroke-width="1"/></pattern>
-<radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".22"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34f5c5"/><stop offset="1" stop-color="#a371f7"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#151b23" stroke-width="1"/></pattern>
+<radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#a371f7" stop-opacity=".07"/><stop offset="1" stop-color="#a371f7" stop-opacity="0"/></radialGradient>
 </defs>
-<rect width="1200" height="416" rx="20" fill="#0a0f1c"/><rect width="1200" height="416" rx="20" fill="url(#grid)"/><rect x=".5" y=".5" width="1199" height="415" rx="19.5" fill="none" stroke="#1f2a40"/>
-<rect x="24" y="24" width="1152" height="368" rx="14" fill="#0d1322" stroke="#1f2a40"/>
-<circle cx="50" cy="52" r="6" fill="#ff5f6d"/><circle cx="70" cy="52" r="6" fill="#2a3550"/><circle cx="90" cy="52" r="6" fill="#34f5c5"/>
-<text x="600" y="57" class="m" font-size="14" fill="#5b6479" text-anchor="middle">training — goals for 2026</text>
-<line x1="24" y1="76" x2="1176" y2="76" stroke="#1f2a40"/>
-<g class="ty" style="animation-delay:.3s"><text x="60" y="116" class="m" font-size="17" font-weight="700" fill="#34f5c5">$</text><text x="84" y="116" class="m" font-size="17" font-weight="700" fill="#e8ecf5">python train.py --model=zyrogx --epochs=4</text></g><g class="ty" style="animation-delay:0.80s">
-<text x="60" y="162" class="m" font-size="16" fill="#5b6479">Epoch 1/4</text>
-<text x="200" y="162" class="m" font-size="16" fill="#e8ecf5">master_deep_learning</text>
-<rect x="660" y="149" width="330" height="14" rx="7" fill="#111829" stroke="#1f2a40"/>
+<rect width="1200" height="416" rx="12" fill="#0d1117"/><rect width="1200" height="416" rx="12" fill="url(#grid)"/><rect x=".5" y=".5" width="1199" height="415" rx="11.5" fill="none" stroke="#30363d"/>
+<rect x="24" y="24" width="1152" height="368" rx="14" fill="#010409" stroke="#30363d"/>
+<circle cx="50" cy="52" r="6" fill="#ff5f6d"/><circle cx="70" cy="52" r="6" fill="#30363d"/><circle cx="90" cy="52" r="6" fill="#34f5c5"/>
+<text x="600" y="57" class="m" font-size="14" fill="#6e7681" text-anchor="middle">training — goals for 2026</text>
+<line x1="24" y1="76" x2="1176" y2="76" stroke="#30363d"/>
+<g class="ty" style="animation-delay:.3s"><text x="60" y="116" class="m" font-size="17" font-weight="700" fill="#34f5c5">$</text><text x="84" y="116" class="m" font-size="17" font-weight="700" fill="#f0f6fc">python train.py --model=zyrogx --epochs=4</text></g><g class="ty" style="animation-delay:0.80s">
+<text x="60" y="162" class="m" font-size="16" fill="#6e7681">Epoch 1/4</text>
+<text x="200" y="162" class="m" font-size="16" fill="#f0f6fc">master_deep_learning</text>
+<rect x="660" y="149" width="330" height="14" rx="7" fill="#161b22" stroke="#30363d"/>
 <rect x="660" y="149" width="231" height="14" rx="7" fill="url(#gr)" class="bar" style="animation-delay:1.00s"/>
 <text x="1010" y="162" class="m" font-size="16" font-weight="700" fill="#34f5c5"> 70%</text>
 </g><g class="ty" style="animation-delay:1.25s">
-<text x="60" y="200" class="m" font-size="16" fill="#5b6479">Epoch 2/4</text>
-<text x="200" y="200" class="m" font-size="16" fill="#e8ecf5">llms_rag_and_agents</text>
-<rect x="660" y="187" width="330" height="14" rx="7" fill="#111829" stroke="#1f2a40"/>
+<text x="60" y="200" class="m" font-size="16" fill="#6e7681">Epoch 2/4</text>
+<text x="200" y="200" class="m" font-size="16" fill="#f0f6fc">llms_rag_and_agents</text>
+<rect x="660" y="187" width="330" height="14" rx="7" fill="#161b22" stroke="#30363d"/>
 <rect x="660" y="187" width="182" height="14" rx="7" fill="url(#gr)" class="bar" style="animation-delay:1.45s"/>
 <text x="1010" y="200" class="m" font-size="16" font-weight="700" fill="#34f5c5"> 55%</text>
 </g><g class="ty" style="animation-delay:1.70s">
-<text x="60" y="238" class="m" font-size="16" fill="#5b6479">Epoch 3/4</text>
-<text x="200" y="238" class="m" font-size="16" fill="#e8ecf5">ship_a_saas_ai_product</text>
-<rect x="660" y="225" width="330" height="14" rx="7" fill="#111829" stroke="#1f2a40"/>
+<text x="60" y="238" class="m" font-size="16" fill="#6e7681">Epoch 3/4</text>
+<text x="200" y="238" class="m" font-size="16" fill="#f0f6fc">ship_a_saas_ai_product</text>
+<rect x="660" y="225" width="330" height="14" rx="7" fill="#161b22" stroke="#30363d"/>
 <rect x="660" y="225" width="82" height="14" rx="7" fill="url(#gr)" class="bar" style="animation-delay:1.90s"/>
-<text x="1010" y="238" class="m" font-size="16" font-weight="700" fill="#8a93a8"> 25%</text>
+<text x="1010" y="238" class="m" font-size="16" font-weight="700" fill="#9198a1"> 25%</text>
 </g><g class="ty" style="animation-delay:2.15s">
-<text x="60" y="276" class="m" font-size="16" fill="#5b6479">Epoch 4/4</text>
-<text x="200" y="276" class="m" font-size="16" fill="#e8ecf5">contribute_to_open_source_ai</text>
-<rect x="660" y="263" width="330" height="14" rx="7" fill="#111829" stroke="#1f2a40"/>
+<text x="60" y="276" class="m" font-size="16" fill="#6e7681">Epoch 4/4</text>
+<text x="200" y="276" class="m" font-size="16" fill="#f0f6fc">contribute_to_open_source_ai</text>
+<rect x="660" y="263" width="330" height="14" rx="7" fill="#161b22" stroke="#30363d"/>
 <rect x="660" y="263" width="50" height="14" rx="7" fill="url(#gr)" class="bar" style="animation-delay:2.35s"/>
-<text x="1010" y="276" class="m" font-size="16" font-weight="700" fill="#8a93a8"> 15%</text>
-</g><g class="ty" style="animation-delay:2.60s"><text x="60" y="328" class="m" font-size="16" fill="#8b5cf6">→ checkpoint saved: zyrogx.github.io</text></g><g class="ty" style="animation-delay:2.90s"><text x="60" y="366" class="m" font-size="17" font-weight="700" fill="#34f5c5">$</text><rect x="84" y="351" width="10" height="19" fill="#34f5c5" class="bl"/></g>
+<text x="1010" y="276" class="m" font-size="16" font-weight="700" fill="#9198a1"> 15%</text>
+</g><g class="ty" style="animation-delay:2.60s"><text x="60" y="328" class="m" font-size="16" fill="#a371f7">→ checkpoint saved: zyrogx.github.io</text></g><g class="ty" style="animation-delay:2.90s"><text x="60" y="366" class="m" font-size="17" font-weight="700" fill="#34f5c5">$</text><rect x="84" y="351" width="10" height="19" fill="#34f5c5" class="bl"/></g>
 </svg>

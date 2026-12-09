@@ -39,9 +39,9 @@ TRAINING = [  # (goal, percent done) for the "training log" card; update as you 
 ]
 # --------------------------------------------------------------
 
-BG, PANEL, LINE = '#0a0f1c', '#111829', '#1f2a40'
-TEXT, MUTED, DIM = '#e8ecf5', '#8a93a8', '#5b6479'
-MINT, VIOLET = '#34f5c5', '#8b5cf6'
+BG, PANEL, LINE = '#0d1117', '#161b22', '#30363d'  # GitHub dark theme
+TEXT, MUTED, DIM = '#f0f6fc', '#9198a1', '#6e7681'
+MINT, VIOLET = '#34f5c5', '#a371f7'
 LANG = {'Python': '#3776ab', 'Jupyter': '#f37626', 'Dart': '#00b4ab', 'App': VIOLET}
 
 HEAD = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{a}">
@@ -56,8 +56,8 @@ HEAD = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{
 </style>
 <defs>
 <linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{mint}"/><stop offset="1" stop-color="{violet}"/></linearGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#141c2e" stroke-width="1"/></pattern>
-<radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="{violet}" stop-opacity=".22"/><stop offset="1" stop-color="{violet}" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#151b23" stroke-width="1"/></pattern>
+<radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="{violet}" stop-opacity=".07"/><stop offset="1" stop-color="{violet}" stop-opacity="0"/></radialGradient>
 </defs>
 '''
 
@@ -65,9 +65,9 @@ def head(w, h, a, css=''):
     return HEAD.format(w=w, h=h, a=esc(a), css=css, mint=MINT, violet=VIOLET)
 
 def card(w, h, glow=True):
-    return (f'<rect width="{w}" height="{h}" rx="20" fill="{BG}"/><rect width="{w}" height="{h}" rx="20" fill="url(#grid)"/>'
-            + (f'<rect width="{w}" height="{h}" rx="20" fill="url(#glow)"/>' if glow else '')
-            + f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="19.5" fill="none" stroke="{LINE}"/>')
+    return (f'<rect width="{w}" height="{h}" rx="12" fill="{BG}"/><rect width="{w}" height="{h}" rx="12" fill="url(#grid)"/>'
+            + (f'<rect width="{w}" height="{h}" rx="12" fill="url(#glow)"/>' if glow else '')
+            + f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="11.5" fill="none" stroke="{LINE}"/>')
 
 def esc(t):
     return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;')
@@ -189,8 +189,8 @@ w('training', head(1200, H, 'Training log of my goals: ' + ', '.join(f'{g.replac
   '.ty{animation:ty .55s steps(20) both}@keyframes ty{from{clip-path:inset(0 100% 0 0)}}'
   '.bar{animation:gw 1.1s cubic-bezier(.2,.8,.2,1) both}@keyframes gw{from{width:0}}'
   '.bl{animation:bl 1.1s steps(1) infinite}@keyframes bl{50%{opacity:0}}') + card(1200, H, glow=False) + f'''
-<rect x="24" y="24" width="1152" height="{H - 48}" rx="14" fill="#0d1322" stroke="{LINE}"/>
-<circle cx="50" cy="52" r="6" fill="#ff5f6d"/><circle cx="70" cy="52" r="6" fill="#2a3550"/><circle cx="90" cy="52" r="6" fill="{MINT}"/>
+<rect x="24" y="24" width="1152" height="{H - 48}" rx="14" fill="#010409" stroke="{LINE}"/>
+<circle cx="50" cy="52" r="6" fill="#ff5f6d"/><circle cx="70" cy="52" r="6" fill="#30363d"/><circle cx="90" cy="52" r="6" fill="{MINT}"/>
 <text x="600" y="57" class="m" font-size="14" fill="{DIM}" text-anchor="middle">training — goals for 2026</text>
 <line x1="24" y1="76" x2="1176" y2="76" stroke="{LINE}"/>
 {''.join(lines)}
@@ -238,7 +238,7 @@ w('stats', head(1200, 312, f'On GitHub: {tiles[0][0]} contributions in the last 
 last = weeks[-52:]
 vals = sorted(n for wk in last for _, n in wk if n)
 cut = [vals[int(len(vals) * f)] for f in (.25, .5, .75)] if vals else [1, 2, 3]
-SHADES = [PANEL, '#123b3d', '#16716a', '#22b394', MINT]
+SHADES = [PANEL, '#0f3a33', '#12705e', '#20b392', MINT]
 def shade(n):
     if not n: return SHADES[0]
     return SHADES[1 + sum(n > c for c in cut)]
