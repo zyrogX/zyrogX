@@ -1,58 +1,21 @@
-#  Welcome to My GitHub Profile!
+<a href="https://zyrogx.github.io"><img src="img/hero.svg" width="100%" alt="Hi, I'm Muhammad Iftikhar. I build AI tools: RAG chatbots, fine-tuned LLMs and ML apps."></a>
 
-Hi there! I'm **Muhammad Iftikhar**, a passionate developer, AI enthusiast, and cloud practitioner. I'm on a mission to become a leading AI Solutions Engineer by building production-grade AI tools and solutions.
-
-I specialize in developing scalable applications in **Machine Learning**, **Deep Learning**, **Computer Vision**, and **Natural Language Processing**, with a touch of mobile magic using **Flutter**.
-
----
-
-##  Tech Stack
-
-###  Artificial Intelligence & Machine Learning
-<p align="left">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/NLP-Spacy-blueviolet?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Transformers-HuggingFace-yellow?style=for-the-badge" />
+<p align="center">
+  <a href="https://zyrogx.github.io"><img src="img/btn-site.svg" height="40" alt="zyrogx.github.io, portfolio"></a>
+  <a href="https://github.com/zyrogX?tab=repositories"><img src="img/btn-repos.svg" height="40" alt="Projects"></a>
 </p>
 
-###  Programming & Core
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="img/stats.svg" width="100%" alt="My GitHub numbers">
+<img src="img/heatmap.svg" width="100%" alt="Contributions per day over the last year">
+
+<p>
+  <a href="https://github.com/zyrogX/Youtube_chatbot"><img src="img/proj-1.svg" width="49%" alt="YouTube Chatbot: chat with any video using RAG"></a>
+  <a href="https://github.com/zyrogX/PEFT--LLaMA-3.2-3B-"><img src="img/proj-2.svg" width="49%" alt="LLaMA 3.2 3B fine-tuned with PEFT and LoRA"></a>
+  <a href="https://github.com/zyrogX/email-spam-ham-phishing-detector"><img src="img/proj-3.svg" width="49%" alt="Spam and phishing email detector with XGBoost"></a>
+  <a href="https://github.com/zyrogX/chat_diagnosis_demo"><img src="img/proj-4.svg" width="49%" alt="Chat Diagnosis: parents reach doctors with AI help"></a>
 </p>
 
-###  Mobile App Development
-<p align="left">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-</p>
+<img src="img/stack.svg" width="100%" alt="Tech stack">
+<img src="img/training.svg" width="100%" alt="My goals for 2026 as a training log">
 
-###  Cloud & DevOps
-<p align="left">
-
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white" />
-</p>
-
----
- 
-##  Goals for 2025
-
-- Master advanced Deep Learning (GANs, LLMs, Vision Transformers).
-- Contribute to open-source AI frameworks.
-- Build a SaaS AI product.
-- Launch a full-stack AI-powered mobile application using Flutter + AI.
-
----
-
- 
- 
-
-> “Your model is only as good as your curiosity.”
-
+<p align="center"><sub>Every card is hand-drawn SVG · numbers redrawn every night by a GitHub Action · <a href="https://zyrogx.github.io">zyrogx.github.io</a></sub></p>

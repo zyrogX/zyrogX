@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 200" width="590" height="200" role="img" aria-label="Project: Spam &amp; Phishing Detector. Sorts emails into ham, spam or phishing. XGBoost with SMOTE for the rare classes.">
+<style>
+/*FONTS*/
+.s{font-family:'SG','Segoe UI',-apple-system,Helvetica,Arial,sans-serif}
+.m{font-family:'JB',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34f5c5"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#141c2e" stroke-width="1"/></pattern>
+<radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".22"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="590" height="200" rx="20" fill="#0a0f1c"/><rect width="590" height="200" rx="20" fill="url(#grid)"/><rect x=".5" y=".5" width="589" height="199" rx="19.5" fill="none" stroke="#1f2a40"/>
+<circle cx="40" cy="42" r="6" fill="#f37626"/>
+<text x="54" y="47" class="m" font-size="13" fill="#8a93a8">Jupyter · email-spam-ham-phishing-detector</text>
+<text x="552" y="48" class="m" font-size="18" fill="#34f5c5" text-anchor="end">↗</text>
+<text x="32" y="88" class="s" font-size="26" font-weight="700" letter-spacing="-.6" fill="#e8ecf5">Spam &amp; Phishing Detector</text>
+<text x="32" y="114" class="s" font-size="16" fill="#8a93a8">Sorts emails into ham, spam or phishing.</text>
+<text x="32" y="135" class="s" font-size="16" fill="#8a93a8">XGBoost with SMOTE for the rare classes.</text>
+<rect x="32" y="146" width="83" height="28" rx="14" fill="#111829" stroke="#1f2a40"/><text x="46" y="165" class="m" font-size="13" font-weight="400" fill="#e8ecf5">XGBoost</text><rect x="123" y="146" width="51" height="28" rx="14" fill="#111829" stroke="#1f2a40"/><text x="137" y="165" class="m" font-size="13" font-weight="400" fill="#e8ecf5">NLP</text>
+</svg>
