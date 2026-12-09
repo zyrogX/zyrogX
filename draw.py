@@ -12,6 +12,7 @@ TAGLINE = 'I build AI tools: RAG chatbots, fine-tuned LLMs and ML apps.'
 CHIPS = [('ML student', 1), ('LLMs & RAG', 0), ('Flutter', 0), ('based in Pakistan', 0)]
 BUTTONS = [  # (file name, label, small text, highlighted)
     ('btn-site', 'zyrogx.github.io', 'portfolio', 1),
+    ('btn-linkedin', 'LinkedIn', 'in/zyrog', 0),
     ('btn-repos', 'Projects', f'{19} repos', 0),
 ]
 STACK = [

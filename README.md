@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="https://zyrogx.github.io"><img src="img/btn-site.svg" height="40" alt="zyrogx.github.io, portfolio"></a>
+  <a href="https://www.linkedin.com/in/zyrog/"><img src="img/btn-linkedin.svg" height="40" alt="LinkedIn, in/zyrog"></a>
   <a href="https://github.com/zyrogX?tab=repositories"><img src="img/btn-repos.svg" height="40" alt="Projects"></a>
 </p>
 
